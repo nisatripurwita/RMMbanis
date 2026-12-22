@@ -32,7 +32,7 @@ const menus = [
         category: "Minuman",
         description: "Es teh segar dengan rasa manis dari gula asli.",
         price: 3000,
-        image: "asset/es-teh.jpeg",
+        image: "asset/es teh.jpeg",
         badge: ""
     },
     {
